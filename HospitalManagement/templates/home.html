@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            margin-top: 20px;
+        }
+
+        /* Banner image */
+        .banner-img {
+            width: 100%;          /* full width */
+            height: auto;         /* maintain aspect ratio */
+            max-height: 300px;    /* optional: scale to 50% of normal screen height */
+            object-fit: contain;  /* ensures full image visible */
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        p {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 30px auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn-card {
+            width: 180px;
+            margin: 15px;
+            text-align: center;
+        }
+
+        .btn-card img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .btn-card button {
+            width: 100%;
+            padding: 10px;
+            font-size: 14px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .btn-card button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .btn-card {
+                width: 45%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>Hospital Management System</h1>
+
+<!-- Banner Image -->
+<img src="/images/hospital.png" alt="Hospital" class="banner-img">
+
+<p>Select Your Portal</p>
+
+<div class="container">
+    <!-- Administrator -->
+    <div class="btn-card">
+        <img src="/images/doctor.png" alt="Admin">
+        <button onclick="location.href='/login/admin'">Administrator</button>
+    </div>
+
+    <!-- Doctor -->
+    <div class="btn-card">
+        <img src="/images/doctor.png" alt="Doctor">
+        <button onclick="location.href='/login/doctor'">Doctor</button>
+    </div>
+
+    <!-- Nurse -->
+    <div class="btn-card">
+        <img src="/images/nurse.png" alt="Nurse">
+        <button onclick="location.href='/login/nurse'">Nurse</button>
+    </div>
+
+    <!-- Receptionist -->
+    <div class="btn-card">
+        <img src="/images/doctor.png" alt="Receptionist">
+        <button onclick="location.href='/login/receptionist'">Receptionist</button>
+    </div>
+
+    <!-- Lab Technician -->
+    <div class="btn-card">
+        <img src="/images/lab.png" alt="Lab Technician">
+        <button onclick="location.href='/login/lab'">Lab Technician</button>
+    </div>
+
+    <!-- Pharmacist -->
+    <div class="btn-card">
+        <img src="/images/pharmacy.png" alt="Pharmacist">
+        <button onclick="location.href='/login/pharmacist'">Pharmacist</button>
+    </div>
+
+    <!-- Billing / Accountant -->
+    <div class="btn-card">
+        <img src="/images/doctor.png" alt="Accountant">
+        <button onclick="location.href='/login/accountant'">Billing / Accountant</button>
+    </div>
+
+    <!-- Patient -->
+    <div class="btn-card">
+        <img src="/images/nurse.png" alt="Patient">
+        <button onclick="location.href='/login/patient'">Patient</button>
+    </div>
+
+    <!-- Hospital Management -->
+    <div class="btn-card">
+        <img src="/images/doctor.png" alt="Management">
+        <button onclick="location.href='/login/management'">Hospital Management</button>
+    </div>
+</div>
+
+</body>
+</html>
