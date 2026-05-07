@@ -81,6 +81,7 @@ def view_patients():
 
 @app.route('/receptionist/discharge/<int:patient_id>')
 def discharge_patient(patient_id):
+    print("patient_id", patient_id)
     cursor.execute("SELECT bill_cleared FROM patients WHERE patient_id=%s", (patient_id,))
     patient = cursor.fetchone()
     if not patient:
